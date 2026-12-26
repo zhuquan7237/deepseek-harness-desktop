@@ -1,6 +1,6 @@
 ﻿<div align="center">
 
-<img src="assets/deepseek-whale.png" width="96" alt="DeepSeek" />
+<img src="https://raw.githubusercontent.com/zhuquan7237/zhuquan7237.github.io/main/assets/deepseek-whale.png" width="96" alt="DeepSeek" />
 
 # DeepSeek Harness Desktop
 
@@ -18,7 +18,7 @@ Windows · Linux · macOS 开箱即用。引擎从 npm 安装官方 [`@deepseek-
 [Linux tar.gz](https://dsh.zhuquan.xyz/dl/DeepSeek-0.8.6-linux-x64.tar.gz) ·
 [macOS Apple Silicon](https://dsh.zhuquan.xyz/dl/DeepSeek-0.8.6-mac-arm64.dmg)
 
-<img src="assets/desktop-preview.png" alt="DeepSeek Harness 桌面版 0.8.6：默认皮肤「深海女仆工坊」" width="920" />
+<img src="https://raw.githubusercontent.com/zhuquan7237/zhuquan7237.github.io/main/assets/desktop-preview.png" alt="DeepSeek Harness 桌面版 0.8.6：默认皮肤「深海女仆工坊」" width="920" />
 
 </div>
 
@@ -102,7 +102,7 @@ tar -xzf DeepSeek-0.8.6-linux-x64.tar.gz
 | 更新 Harness | 自己 git pull / 重新构建 | 软件内检查更新 |
 | 界面 | 浏览器 | 原生窗口 + 快捷方式 + 图标 |
 
-这**不是** DeepSeek Harness 的 fork。源码在 [`desktop/`](./desktop/)。
+这**不是** DeepSeek Harness 的 fork。源码在 [`desktop/`](https://github.com/zhuquan7237/zhuquan7237.github.io/tree/main/desktop)。
 
 ## 仓库里还有什么
 
@@ -111,10 +111,11 @@ tar -xzf DeepSeek-0.8.6-linux-x64.tar.gz
 - [浏览器预览](https://dsh.zhuquan.xyz/app/) — 轻量网页版，不能替代完整 Harness
 - [番茄钟](https://dsh.zhuquan.xyz/pomodoro.html)
 
-本地运行桌面壳：
+本地运行桌面壳（源码在源仓库，本仓库只有说明与落地页）：
 
 ```sh
-cd desktop
+git clone https://github.com/zhuquan7237/zhuquan7237.github.io.git
+cd zhuquan7237.github.io/desktop
 npm install
 npm start
 ```
